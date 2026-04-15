@@ -1,1 +1,1 @@
-# DS-project
+# DS-project.This is a C program for a Payroll Management System using a singly linked list. It stores employee details, calculates salary with HRA, DA, and leave deduction, and provides options to add, display, search, update, delete, and count employee records.
